@@ -1,0 +1,30 @@
+{
+  "name": "vampir-koylu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "5-50 kişilik, perde ve telefonlarla oynanan 8-bit Vampir Köylü",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node sunucu/index.js --gelistir",
+    "build": "vite build",
+    "start": "node sunucu/index.js",
+    "test": "node --test",
+    "botlar": "node araclar/botlar.js"
+  },
+  "dependencies": {
+    "@fontsource/jersey-15": "^5.3.1",
+    "@fontsource/press-start-2p": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sirv": "^3.0.2",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.2"
+  }
+}

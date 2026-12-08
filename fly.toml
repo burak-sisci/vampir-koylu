@@ -1,0 +1,35 @@
+# Fly.io ayarı. Odalar bellekte durduğu için TEK makine, HİÇ UYUMADAN çalışır.
+# Aylık tahmini maliyet: shared-cpu-1x 256 MB (Amsterdam) ≈ 2,28 $; ücretsiz plan 5 $'a kadar karşılar.
+# Yayınlamak: fly deploy --ha=false   (--ha=false olmazsa Fly iki makine kurar: hem maliyet ikiye katlanır hem odalar bölünür)
+app = 'vampir-koylu-oyun'
+primary_region = 'ams'
+kill_signal = 'SIGTERM'
+kill_timeout = 5
+
+[build]
+
+[env]
+  PORT = '3000'
+
+[http_service]
+  internal_port = 3000
+  force_https = true          # telefonda ekranın açık kalması https ister
+  auto_stop_machines = 'off'  # uyursa açık odalar silinir
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = 'connections'
+    soft_limit = 800
+    hard_limit = 1000
+
+  [[http_service.checks]]
+    grace_period = '10s'
+    interval = '30s'
+    method = 'GET'
+    path = '/saglik'
+    timeout = '5s'
+
+[[vm]]
+  size = 'shared-cpu-1x'
+  memory = '256mb'

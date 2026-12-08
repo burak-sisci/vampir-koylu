@@ -1,0 +1,63 @@
+.bit.tel .b1{font-size:20px}
+.bit.tel .b2{font-size:14px;line-height:1.6}
+.bit.tel .b3{font-size:11px}
+.bit.tel .m1{font-size:20px}
+.bit.tel .m2{font-size:17px}
+.bit.tel .dg{font-size:12px;padding:12px 12px}
+.gok{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
+.bit .gok{transition-timing-function:steps(6)}
+.s-gece .gk1,.s-safak .gk2,.s-gun .gk3{opacity:1}
+.bit .gk1{background:linear-gradient(#0E0A2A 0 30%,#1A1346 30% 58%,#2A1E66 58%)}
+.bit .gk2{background:linear-gradient(#3B2A7A 0 24%,#7A3A8C 24% 46%,#D4557E 46% 68%,#FF9A5C 68%)}
+.bit .gk3{background:linear-gradient(#3F97E8 0 30%,#62B8FA 30% 58%,#9ADBFF 58%)}
+.yz{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+.s-gece .yz{opacity:1}
+.yz i{position:absolute;width:4px;height:4px;background:#FFF6DF;animation:yildiz 2.6s infinite}
+.bit .yz i{animation-timing-function:steps(2)}
+.ay{position:absolute;left:270px;top:22px;width:76px;height:76px;transition:left 1.4s,top 1.4s}
+.bit .ay{transition-timing-function:steps(10)}
+.s-safak .ay{left:157px;top:58px}
+.s-gun .ay{left:40px;top:16px}
+.ay .yuz{fill:#FFE9B0}
+.ay .kra{fill:#E9C67C}
+.s-gun .ay .yuz,.s-gun .ay .kra{fill:#FFD23F}
+.s-safak .ay .yuz,.s-safak .ay .kra{fill:#FFC247}
+.dg1{position:absolute;left:0;right:0;bottom:0;height:54%}
+.dg1 path{transition:fill 1.2s}
+.s-gece .d1{fill:#1A2A4A}
+.s-safak .d1{fill:#4A3A6A}
+.s-gun .d1{fill:#3B8F6A}
+.ucus{animation:ucus 9s linear infinite}
+.s-gun .ucus{display:none}
+@keyframes ucus{0%{transform:translate(-60px,20px)}30%{transform:translate(110px,-8px)}60%{transform:translate(250px,24px)}to{transform:translate(440px,0)}}
+.gecit{position:absolute;left:0;bottom:4px;display:flex;width:max-content;animation:yuru 30s linear infinite}
+.alan{width:100%;min-height:52px;border:0;padding:0 14px;background:#FFF6DF;color:#140F2D;font:400 22px/1.2 var(--fg)}
+.kisi{min-height:52px;border:0;padding:0 6px;background:var(--panel2);color:var(--metin);font:400 18px/1.1 var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;animation:belir .3s both}
+.bit .kisi:hover{box-shadow:inset 0 0 0 4px var(--soluk)}
+.kisi[aria-pressed="true"]{background:var(--ikinci);color:#140F2D}
+.bit .kisi[aria-pressed="true"]{animation:zipla8 .4s steps(2) infinite}
+.kut{padding:12px 14px;background:var(--panel2)}
+.ort{position:absolute;left:0;right:0;top:60px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:20;background:var(--zemin);padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.cvr{animation:cevir .5s both}
+.bit .cvr{animation-timing-function:steps(6)}
+.rg{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+.rg::-webkit-slider-runnable-track{height:12px;background:var(--zemin)}
+.rg::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:36px;margin-top:-12px;background:var(--ikinci);border:4px solid #140F2D}
+.rg::-moz-range-track{height:12px;background:var(--zemin)}
+.rg::-moz-range-thumb{width:20px;height:28px;border-radius:0;background:var(--ikinci);border:4px solid #140F2D}
+.knf{position:absolute;top:0;width:12px;height:12px;animation:konfeti 3.6s linear infinite}
+.nokta i{display:inline-block;width:16px;height:16px;margin:0 5px;background:var(--ikinci);animation:nokta 1.2s infinite}
+.bit .nokta i{animation-timing-function:steps(3)}
+@keyframes nokta{0%,100%{transform:translateY(0)}40%{transform:translateY(-18px)}}
+.bas{touch-action:none;user-select:none;-webkit-user-select:none}
+.tip{min-height:52px;border:0;padding:0 6px;background:var(--zemin);color:var(--metin);font:400 11px/1.4 var(--fb);cursor:pointer}
+.tip[aria-pressed="true"]{background:var(--ikinci);color:#140F2D}
+.tel{position:relative;width:100%;max-width:480px;height:100vh;height:100dvh;margin:0 auto;padding-top:env(safe-area-inset-top);overscroll-behavior:none}
+body{background:#140F2D;-webkit-tap-highlight-color:transparent}
+.serit{position:relative;flex:none;overflow:hidden;height:clamp(64px,15.6vh,132px)}
+.govde{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding:18px 20px 8px}
+.alt{min-height:92px;padding-bottom:calc(10px + env(safe-area-inset-bottom))!important}
+.alt:empty{min-height:20px}
+.bildiri{flex:none;padding:8px 16px;background:var(--ana);color:#140F2D;text-align:center}
+.alan::placeholder{color:#6B6288;opacity:1}
+.kisi{touch-action:manipulation}
